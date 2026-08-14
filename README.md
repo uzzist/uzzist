@@ -8,7 +8,9 @@ Work Experience:
 
 💻 Triisum Pvt Ltd (Flutter Intern) | Sep 2022 - Dec 2022
 
-💻 Sigi Technologies (Flutter Developer) | Dec 2022 - Present
+💻 Sigi Technologies (Flutter Developer) | Dec 2022 - September 2025
+
+💻 3DLogistix (Mobile Developer) | September 2025 - Present
 
 🧑‍💻‍ I'm not just limited to my day job! I also love taking up part-time freelance projects to explore new challenges and contribute to exciting developments.
 
