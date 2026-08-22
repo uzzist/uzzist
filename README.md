@@ -12,7 +12,7 @@ Work Experience:
 
 💻 3DLogistix (Mobile Developer) | September 2025 - Present
 
-🧑‍💻‍ I'm not just limited to my day job! I also love taking up part-time freelance projects to explore new challenges and contribute to exciting developments.
+🧑‍💻‍ I'm not just limited to my day job! I also love taking up freelance projects to explore new challenges and contribute to exciting developments.
 
 
 Feel free to explore my repositories and don't hesitate to reach out for collaboration or discussions. Happy coding! 🚀
