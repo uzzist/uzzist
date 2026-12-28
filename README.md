@@ -1,18 +1,21 @@
-Hello!👋 
+# 👋 Hi, I'm Muhammad Uzair!
 
-I'm Muhammad Uzair, a passionate Mobile App developer with a Bachelor's degree in Computer Science from the University of Central Punjab. I thrive on turning innovative ideas into efficient and user-friendly mobile applications.
+I'm a Senior Flutter / Mobile Developer with 4+ years of experience building scalable, high-performance Android and iOS applications.
 
-🎓 Education: Bachelors in Computer Science, University of Central Punjab (2018-2022), CGPA: 3.63 / 4.0
+I specialize in Flutter, Dart, Clean Architecture, and mobile app development, with experience across logistics, warehouse management, fintech, food delivery, and booking platforms.
 
-Work Experience:
+💼 **Professional Experience**
+- **Groupe SBC (Canada)** — Mobile Developer | Remote
+- **3DLogistix (Australia)** — Mobile Developer | Remote
+- **Sigi Technologies** — Flutter Developer
+- **Triisum Pvt. Ltd.** — Flutter Developer Intern
 
-💻 Triisum Pvt Ltd (Flutter Intern) | Sep 2022 - Dec 2022
+Alongside my full-time roles, I've also worked on part-time remote engagements and freelance projects with international clients.
 
-💻 Sigi Technologies (Flutter Developer) | Dec 2022 - September 2025
+🛠️ **Tech Stack:** Flutter, Dart, Firebase, Supabase, REST APIs, WebSockets, GetX, BLoC, Riverpod, Clean Architecture, Git, CI/CD.
 
-💻 3DLogistix (Mobile Developer) | September 2025 - Present
+🎓 **Education:** BS Computer Science, University of Central Punjab (CGPA: 3.63/4.00).
 
-🧑‍💻‍ I'm not just limited to my day job! I also love taking up freelance projects to explore new challenges and contribute to exciting developments.
+🚀 Passionate about building great products, solving problems, and exploring new technologies.
 
-
-Feel free to explore my repositories and don't hesitate to reach out for collaboration or discussions. Happy coding! 🚀
+Feel free to explore my repositories or reach out for collaboration!
